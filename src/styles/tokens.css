@@ -1,0 +1,18 @@
+@theme {
+  --font-franklin: "Libre Franklin", sans-serif;
+
+  --color-blue-200: hsl(223, 100%, 88%);
+  --color-blue-500: hsl(223, 87%, 63%);
+  --color-red-400: hsl(354, 100%, 66%);
+  --color-gray-400: hsl(0, 0%, 59%);
+  --color-blue-950: hsl(209, 33%, 12%);
+
+  /* @link https://utopia.fyi/type/calculator?c=320,12,1.2,1440,20,1.25,5,1,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
+  --font-sm: clamp(0.625rem, 0.5179rem + 0.5357vw, 1rem);
+  --font-base: clamp(0.75rem, 0.6071rem + 0.7143vw, 1.25rem);
+  --font-lg: clamp(0.9rem, 0.7107rem + 0.9464vw, 1.5625rem);
+  --font-xl: clamp(1.08rem, 0.8305rem + 1.2473vw, 1.9531rem);
+  --font-2xl: clamp(1.296rem, 0.9687rem + 1.6363vw, 2.4414rem);
+  --font-3xl: clamp(1.5552rem, 1.1276rem + 2.1379vw, 3.0518rem);
+  --font-4xl: clamp(1.8662rem, 1.3095rem + 2.7835vw, 3.8147rem);
+}

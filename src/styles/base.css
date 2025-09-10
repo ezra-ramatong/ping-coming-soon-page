@@ -1,0 +1,27 @@
+@layer base {
+  body {
+    color: var(--color-blue-950);
+    font-family: var(--font-franklin);
+    font-size: var(--font-base);
+    line-height: 1.5;
+  }
+
+  h1 {
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-3xl);
+  }
+
+  input::placeholder {
+    color: var(--color-gray-400);
+  }
+
+  button {
+    color: var(--color-slate-100);
+    font-weight: var(--font-weight-semibold);
+  }
+
+  footer p {
+    color: var(--color-gray-400);
+    font-size: var(--font-sm);
+  }
+}
