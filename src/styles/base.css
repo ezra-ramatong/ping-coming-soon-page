@@ -8,20 +8,29 @@
 
   h1 {
     font-weight: var(--font-weight-bold);
-    font-size: var(--font-3xl);
+    font-size: var(--font-2xl);
+  }
+
+  p {
+    text-align: center;
   }
 
   input::placeholder {
     color: var(--color-gray-400);
+    font-size: var(--font-sm);
   }
 
   button {
     color: var(--color-slate-100);
     font-weight: var(--font-weight-semibold);
+    font-size: var(--font-sm);
   }
 
-  footer p {
-    color: var(--color-gray-400);
-    font-size: var(--font-sm);
+  footer {
+    @apply p-9;
+    & p {
+      color: var(--color-gray-400);
+      font-size: var(--font-sm);
+    }
   }
 }

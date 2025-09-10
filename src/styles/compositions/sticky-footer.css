@@ -1,0 +1,7 @@
+@layer compositions {
+  .sticky-footer {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    min-height: 100dvh;
+  }
+}

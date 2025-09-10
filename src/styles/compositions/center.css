@@ -1,5 +1,5 @@
 @layer compositions {
   .center {
-    @apply mx-auto box-border block min-h-dvh max-w-6xl px-8 py-14 md:px-5;
+    @apply mx-auto box-border block max-w-2xl px-7 pt-20 md:px-5;
   }
 }

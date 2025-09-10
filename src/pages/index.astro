@@ -3,13 +3,43 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 const title = "Ping Coming Soon";
 ---
 
-<BaseLayout title={title}>
-  <h1><span class="font-light text-gray-400">We are launching</span> soon!</h1>
+<BaseLayout title={title} bodyClasses="sticky-footer" mainClasses="center">
+  <div class="flow items-center gap-9 sm:gap-10">
+    <img class="mt-1 max-sm:w-13" src="/images/logo.svg" alt="Ping" />
 
-  <p>Subscribe and get notified</p>
+    <section class="flow gap-3.5 sm:gap-2.5">
+      <h1 class="md:text-(length:--font-3xl)">
+        <span class="font-light text-gray-400">We are launching</span> soon!
+      </h1>
+      <p>Subscribe and get notified</p>
+    </section>
 
-  <form action="#">
-    <input type="email" placeholder="Your email address..." />
-    <button>Notify Me</button>
-  </form>
+    <form
+      class="flow gap-sm -mt-2 w-full px-4 sm:mt-0 sm:flex-row sm:justify-between sm:px-0"
+      action="#"
+    >
+      <input
+        class="pill basis-8/12 border border-blue-200"
+        type="email"
+        placeholder="Your email address..."
+      />
+      <button class="pill grow bg-blue-500 shadow-lg shadow-indigo-200"
+        >Notify Me</button
+      >
+    </form>
+
+    <img
+      class="mt-8 sm:mt-11"
+      src="/images/illustration-dashboard.png"
+      alt="Dashboard illustration"
+    />
+  </div>
 </BaseLayout>
+
+<style>
+  @reference "../styles/index.css";
+
+  .pill {
+    @apply rounded-full px-8 py-2.5 sm:py-3;
+  }
+</style>

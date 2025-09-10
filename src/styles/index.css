@@ -12,3 +12,6 @@
 
 /* Compositions */
 @import "./compositions/flow.css";
+@import "./compositions/center.css";
+@import "./compositions/sticky-footer.css";
+@import "./compositions/cluster.css";
