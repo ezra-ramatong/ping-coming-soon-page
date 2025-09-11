@@ -27,7 +27,7 @@
   }
 
   footer {
-    @apply p-9;
+    @apply p-9 sm:p-6;
     & p {
       color: var(--color-gray-400);
       font-size: var(--font-sm);
